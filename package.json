@@ -1,0 +1,40 @@
+{
+  "name": "novamind",
+  "version": "1.0.0",
+  "description": "🧠 NovaMind — Open-source AI agent powered by Ollama. CLI + Web UI. Chat history, RAG, function calling, custom personas.",
+  "type": "module",
+  "main": "dist/web/server.js",
+  "bin": {
+    "novamind": "./bin/novamind"
+  },
+  "scripts": {
+    "dev": "tsx src/web/server.ts",
+    "build": "tsc",
+    "start": "node dist/web/server.js",
+    "cli": "tsx src/cli/index.ts",
+    "docker:build": "docker compose build",
+    "docker:up": "docker compose up -d",
+    "docker:down": "docker compose down"
+  },
+  "keywords": ["ai", "ollama", "chatbot", "cli", "agent", "rag", "function-calling"],
+  "author": "tructt",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.7.0",
+    "chalk": "^5.4.1",
+    "commander": "^13.1.0",
+    "express": "^4.21.2",
+    "marked": "^15.0.7",
+    "multer": "^1.4.5-lts.1",
+    "ora": "^8.1.1",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/express": "^5.0.0",
+    "@types/multer": "^1.4.12",
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
