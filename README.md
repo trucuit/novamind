@@ -44,7 +44,7 @@ novamind/
 ## Setup and Run
 
 ```bash
-cd /Users/<user>/Public/Workspace/Projects/novamind
+cd /path/to/novamind
 npm install
 npm run dev
 npm run build
